@@ -1,0 +1,6 @@
+streamlit
+streamlit-webrtc
+tensorflow
+opencv-python-headless
+Pillow
+numpy
