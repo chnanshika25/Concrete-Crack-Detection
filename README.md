@@ -5,7 +5,7 @@ One of the key features of this system is its flexible input options. Users can 
 
 The system is trained on well-known datasets including SDNET2018 and Kaggle Concrete Crack Images, covering a variety of crack types and concrete conditions. The model highlights detected cracks on the images, allowing users to visualize the exact areas that require attention. This visual feedback makes maintenance planning faster and more efficient.
 
-Features:
+**Features:**
 
 Automatic crack detection from images or webcam input.
 
@@ -17,7 +17,7 @@ User-friendly interface for interactive inspections.
 
 Tech Stack: Python, TensorFlow/Keras, OpenCV, NumPy, Matplotlib, Pandas.
 
-Use Cases:
+**Use Cases:**
 
 Structural health monitoring for buildings, bridges, and roads.
 
@@ -25,7 +25,7 @@ Automation of maintenance inspections in construction projects.
 
 Educational and research tool for civil engineering studies.
 
-Datasets:
+**Datasets:**
 
 SDNET2018 Dataset
 
